@@ -325,7 +325,7 @@ export const translations = {
     contactAdministrator: 'İnzibatçı ilə Əlaqə',
     protectedBy: '256-bit AES şifrələmə ilə qorunur.',
     enterpriseIntelligence: 'Pərakəndə Şəbəkələri üçün Korporativ Kəşfiyyat.',
-    unlockPower: 'Müştəri məlumatlarını ölçülə bilən artıma çevirmək üçün AI-nın gücünü açın. Seriya sədaqətindən real-vaxt inventar idarəetməsinə qədər.',
+    unlockPower: 'Müştəri məlumatlarını ölçülə bilən biznes artımına çevirin. Süni intellektlə gücləndirilmiş "streak" alış-verişə əsaslanan sədaqət sistemi ilə',
     dailyTransactions: 'Günlük Əməliyyatlar',
     avgBasketLift: 'Orta Səbət Artımı',
     
